@@ -1,4 +1,4 @@
-# Module: Optimism Sepolia Deployment (latest run)
+# Module 7: Optimism Sepolia Deployment
 
 - **Proxy Address:** `0xA2fc854b8Ec461af350B430b2191192C57E47978`  
   [View on Etherscan](https://sepolia-optimism.etherscan.io/address/0xA2fc854b8Ec461af350B430b2191192C57E47978)
