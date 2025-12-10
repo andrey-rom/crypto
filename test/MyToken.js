@@ -512,13 +512,13 @@ describe("MyToken", function () {
         expect(await myToken.allowance(deployer.address, addr1.address)).to.equal(maxUint256);
       });
 
-      it("Should allow approval to zero address", async function () {
+      it("Should fail when approving to zero address", async function () {
         const zeroAddress = "0x0000000000000000000000000000000000000000";
         const amount = ethers.parseEther("100");
 
-        await myToken.approve(zeroAddress, amount);
-
-        expect(await myToken.allowance(deployer.address, zeroAddress)).to.equal(amount);
+        await expect(
+          myToken.approve(zeroAddress, amount)
+        ).to.be.revertedWithCustomError(myToken, "ERC20InvalidSpender");
       });
     });
 
@@ -598,23 +598,23 @@ describe("MyToken", function () {
         expect(await myToken.totalSupply()).to.equal(initialSupply);
       });
 
-      it("Should allow minting to zero address", async function () {
+      it("Should fail when minting to zero address", async function () {
         const zeroAddress = "0x0000000000000000000000000000000000000000";
         const amount = ethers.parseEther("1000");
 
-        await myToken.mint(zeroAddress, amount);
-
-        expect(await myToken.balanceOf(zeroAddress)).to.equal(amount);
+        await expect(
+          myToken.mint(zeroAddress, amount)
+        ).to.be.revertedWithCustomError(myToken, "ERC20InvalidReceiver");
       });
 
-      it("Should allow minting maximum uint256 value", async function () {
+      it("Should fail when minting maximum uint256 value (overflow)", async function () {
         const maxUint256 = ethers.MaxUint256;
         const initialSupply = await myToken.totalSupply();
 
-        await myToken.mint(addr1.address, maxUint256);
-
-        expect(await myToken.balanceOf(addr1.address)).to.equal(maxUint256);
-        expect(await myToken.totalSupply()).to.equal(initialSupply + maxUint256);
+        // Minting MaxUint256 will cause overflow when added to existing supply
+        await expect(
+          myToken.mint(addr1.address, maxUint256)
+        ).to.be.revertedWithPanic(0x11); // Arithmetic overflow
       });
     });
   });
