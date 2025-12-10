@@ -128,14 +128,3 @@ Token symbol: MTK
 Total supply: 3000500.0
 Proxy verification successful.
 ```
-
-## Explorer Links (Evidence)
-- Mint tx: [`0x72a5352f9437227110c641cc23109720dc75d63c6fe61ccf32e8ed19d5b9460d`](https://sepolia-optimism.etherscan.io/tx/0x72a5352f9437227110c641cc23109720dc75d63c6fe61ccf32e8ed19d5b9460d)
-- Transfer tx: [`0x402ac38e4b774656cb45278b265c598c74a272acc40b2a98cf96e584c419768e7`](https://sepolia-optimism.etherscan.io/tx/0x402ac38e4b774656cb45278b265c598c74a272acc40b2a98cf96e584c419768e7)
-- Upgrade tx (successful): [`0xa4c1023dce25ce6a47…c77c0`](https://sepolia-optimism.etherscan.io/tx/0xa4c1023dce25ce6a47d1faccd4436cf2f70a63c688d0e9a99fa6dadf5c77c0)
-
-## Screenshots
-- Mint: `/Users/groupienoseen/.cursor/projects/Users-groupienoseen-Desktop-crypto/assets/Screenshot_2025-12-10_at_21.51.22-cea80628-c79c-4f6d-8870-85e2f64f2aae.png`
-- Transfer: `/Users/groupienoseen/.cursor/projects/Users-groupienoseen-Desktop-crypto/assets/Screenshot_2025-12-10_at_21.51.32-9ea8b66b-debf-43c8-915d-d6bfa9cacbd8.png`
-- Upgrade (attempt): `/Users/groupienoseen/.cursor/projects/Users-groupienoseen-Desktop-crypto/assets/Screenshot_2025-12-10_at_21.51.42-9e5b8ceb-55d3-48e2-bffc-b82f7ec9c0af.png`
-- Upgrade (successful): `/Users/groupienoseen/.cursor/projects/Users-groupienoseen-Desktop-crypto/assets/Screenshot_2025-12-10_at_21.51.56-88d0b652-b90b-4b87-8376-8219491aeebe.png`
