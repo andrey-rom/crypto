@@ -1,0 +1,105 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  background: #0b1021;
+  color: #f5f7ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0b1021;
+}
+
+.page {
+  padding: 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.card {
+  background: #141a31;
+  border: 1px solid #1f2a44;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 12px #0006;
+}
+
+label {
+  display: block;
+  margin: 8px 0 4px;
+  font-weight: 600;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #27324d;
+  background: #0f1428;
+  color: #f5f7ff;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  cursor: pointer;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #2f6fec;
+  background: #2f6fec;
+  color: #f5f7ff;
+  font-weight: 700;
+}
+
+button.secondary {
+  background: #1d253d;
+  border-color: #2c3656;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.row > * {
+  flex: 1;
+  min-width: 240px;
+}
+
+.tx-actions {
+  margin-top: 8px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.status {
+  white-space: pre-wrap;
+  background: #0f1428;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #27324d;
+  min-height: 42px;
+}
+
+.muted {
+  color: #9fb0d3;
+  font-size: 12px;
+}
