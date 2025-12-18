@@ -1,0 +1,24 @@
+{
+  "name": "Azure Warrior",
+  "description": "A powerful warrior with azure armor and mystical abilities.",
+  "image": "ipfs://bafybeibaya3jr55swvcz5feg4ufqio4qfa3rsok2rqc6pjjelyiye24m5i",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Warrior"
+    },
+    {
+      "trait_type": "Strength",
+      "value": 85
+    },
+    {
+      "trait_type": "Speed",
+      "value": 60
+    }
+  ]
+}
+

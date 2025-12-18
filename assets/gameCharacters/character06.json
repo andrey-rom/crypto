@@ -1,0 +1,24 @@
+{
+  "name": "Desert Ranger",
+  "description": "A skilled ranger adapted to desert environments.",
+  "image": "ipfs://YOUR_IMAGE_IPFS_HASH_HERE",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Ranger"
+    },
+    {
+      "trait_type": "Accuracy",
+      "value": 88
+    },
+    {
+      "trait_type": "Survival",
+      "value": 82
+    }
+  ]
+}
+

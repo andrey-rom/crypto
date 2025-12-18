@@ -1,0 +1,35 @@
+{
+  "name": "module9-nft-contracts",
+  "version": "1.0.0",
+  "description": "ERC-721 Soulbound Visit Card and ERC-1155 Game Character Collection NFT Contracts",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:localhost:erc721": "hardhat run scripts/deployERC721.js --network localhost",
+    "deploy:localhost:erc1155": "hardhat run scripts/deployERC1155.js --network localhost",
+    "deploy:sepolia:erc721": "hardhat run scripts/deployERC721.js --network sepolia",
+    "deploy:sepolia:erc1155": "hardhat run scripts/deployERC1155.js --network sepolia"
+  },
+  "keywords": [
+    "nft",
+    "erc721",
+    "erc1155",
+    "soulbound",
+    "solidity",
+    "hardhat"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "hardhat": "^2.26.5"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0",
+    "dotenv": "^16.6.1"
+  },
+  "optionalDependencies": {
+    "@pinata/sdk": "^2.1.0"
+  }
+}

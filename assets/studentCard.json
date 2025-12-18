@@ -1,0 +1,24 @@
+{
+  "name": "Student Visit Card",
+  "description": "A soulbound NFT representing a student's visit card. This token cannot be transferred and is permanently bound to the student's wallet.",
+  "image": "ipfs://bafybeibcunt6xknk6tabzfcxrbz7zo45uig5aqc6oephlis2e5tntl7dry",
+  "attributes": [
+    {
+      "trait_type": "studentName",
+      "value": "John Doe"
+    },
+    {
+      "trait_type": "studentID",
+      "value": "STU001"
+    },
+    {
+      "trait_type": "course",
+      "value": "Cryptocurrency and Blockchain"
+    },
+    {
+      "trait_type": "year",
+      "value": "2025"
+    }
+  ]
+}
+

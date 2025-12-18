@@ -1,0 +1,24 @@
+{
+  "name": "Glacial Sorcerer",
+  "description": "A powerful sorcerer commanding ice magic.",
+  "image": "ipfs://YOUR_IMAGE_IPFS_HASH_HERE",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Sorcerer"
+    },
+    {
+      "trait_type": "Ice Magic",
+      "value": 98
+    },
+    {
+      "trait_type": "Spell Power",
+      "value": 92
+    }
+  ]
+}
+

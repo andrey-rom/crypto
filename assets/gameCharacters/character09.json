@@ -1,0 +1,24 @@
+{
+  "name": "Magma Berserker",
+  "description": "A fierce berserker with volcanic rage.",
+  "image": "ipfs://YOUR_IMAGE_IPFS_HASH_HERE",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Berserker"
+    },
+    {
+      "trait_type": "Attack Power",
+      "value": 100
+    },
+    {
+      "trait_type": "Rage",
+      "value": 95
+    }
+  ]
+}
+

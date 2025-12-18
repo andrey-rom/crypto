@@ -1,0 +1,24 @@
+{
+  "name": "Ember Rogue",
+  "description": "A stealthy rogue with fire-based attacks.",
+  "image": "ipfs://bafybeicemdeaembkwnsldqvoc23gaa5w32qtsk7ou3gpfq5rweu6xyaz3u",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Rogue"
+    },
+    {
+      "trait_type": "Agility",
+      "value": 90
+    },
+    {
+      "trait_type": "Stealth",
+      "value": 85
+    }
+  ]
+}
+

@@ -1,0 +1,24 @@
+{
+  "name": "Rose Bard",
+  "description": "A charismatic bard with enchanting melodies.",
+  "image": "ipfs://YOUR_IMAGE_IPFS_HASH_HERE",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Bard"
+    },
+    {
+      "trait_type": "Charisma",
+      "value": 95
+    },
+    {
+      "trait_type": "Performance",
+      "value": 90
+    }
+  ]
+}
+

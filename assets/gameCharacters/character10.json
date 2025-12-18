@@ -1,0 +1,24 @@
+{
+  "name": "Void Warlock",
+  "description": "A mysterious warlock wielding dark void magic.",
+  "image": "ipfs://YOUR_IMAGE_IPFS_HASH_HERE",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Warlock"
+    },
+    {
+      "trait_type": "Dark Magic",
+      "value": 99
+    },
+    {
+      "trait_type": "Void Power",
+      "value": 98
+    }
+  ]
+}
+

@@ -1,0 +1,24 @@
+{
+  "name": "Neon Mage",
+  "description": "A mystical mage wielding neon-colored magic.",
+  "image": "ipfs://bafybeidjxawekkthpwquyze2mcal3vxdynrzonw2jenv7izsh5o5fafrsu",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Mage"
+    },
+    {
+      "trait_type": "Magic Power",
+      "value": 95
+    },
+    {
+      "trait_type": "Mana",
+      "value": 120
+    }
+  ]
+}
+
