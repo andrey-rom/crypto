@@ -3,7 +3,7 @@ const { ethers } = require("hardhat");
 async function main() {
     const ERC721_ADDRESS = "0x134db9b13102133B8788E39Fb4A3a7941a1292C5"; // Sepolia
     const ERC1155_ADDRESS = "0x8a8738A2C3CEb2Ba577f76b39A87A77A81878856"; // Sepolia
-    const STUDENT_ADDRESS = "0xF95Ffe6Ccd1b2bAbd5f9033ea57E6b5Bb9B2690F"; // using owner as recipient to avoid ERC1155 receiver issue
+    const STUDENT_ADDRESS = "0xF95Ffe6Ccd1b2bAbd5f9033ea57E6b5Bb9B2690F"; 
 
     const [owner] = await ethers.getSigners();
     console.log("Checking balances...");
