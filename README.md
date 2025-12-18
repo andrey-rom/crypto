@@ -61,14 +61,18 @@ Student1 balance: 1
 ```
 
 ### MetaMask
-<!-- Add MetaMask screenshots here -->
+<img width="802" height="619" alt="Screenshot 2025-12-18 at 15 58 04" src="https://github.com/user-attachments/assets/dcbfaffc-c2bc-41ec-87c5-c37b0acae6b7" />
+<img width="794" height="742" alt="Screenshot 2025-12-18 at 15 58 23" src="https://github.com/user-attachments/assets/073a31db-68fe-442f-b5fd-51f293df6a07" />
+<img width="797" height="597" alt="Screenshot 2025-12-18 at 15 57 48" src="https://github.com/user-attachments/assets/ca358b63-6a1b-4ff7-af40-0ad05e654b87" />
+
 
 ### &nbsp;&nbsp;&nbsp;&nbsp;
 
 ## ERC-1155 Game Character Collection Contract
 
 ### MetaMask
-<!-- Add MetaMask screenshots here -->
+<img width="808" height="737" alt="Screenshot 2025-12-18 at 15 57 58" src="https://github.com/user-attachments/assets/f88cfa0b-c558-4c57-9d0c-0bcc559b86f2" />
+
 
 - You can find metadata in assets/gameCharacters/ folder.
 - Files deployed via pinata.cloud/ipfs website ("Pinata Cloud is a pinning service that allows users to host files on the IPFS network")
